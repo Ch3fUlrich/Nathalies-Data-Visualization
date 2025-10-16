@@ -1,0 +1,243 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# =============================================================================
+# Virtual Environments
+# =============================================================================
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+.venv/
+.conda/
+
+# =============================================================================
+# IDEs and Editors
+# =============================================================================
+# PyCharm
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IPython
+profile_default/
+ipython_config.py
+
+# Spyder
+.spyderproject
+.spyproject
+
+# =============================================================================
+# Operating Systems
+# =============================================================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+Desktop.ini
+$RECYCLE.BIN/
+*.stackdump
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# =============================================================================
+# Data Files (Large Datasets)
+# =============================================================================
+# Keep YAML/YML metadata files but ignore large data files
+Data/**/*.mat
+Data/**/*.h5
+Data/**/*.hdf5
+Data/**/*.npy
+Data/**/*.npz
+Data/**/*.pkl
+Data/**/*.pickle
+Data/**/*.dat
+Data/**/*.bin
+Data/**
+
+# Keep metadata files
+!Data/**/*.json
+!Data/**/*.txt
+
+# =============================================================================
+# Output and Generated Files
+# =============================================================================
+output/
+results/
+figures/
+plots/
+
+# Generated images (except specific assets)
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.pdf
+*.svg
+*.eps
+
+# Keep specific assets needed for the app
+!assets/*.png
+!assets/*.jpg
+!docs/**/*.png
+!docs/**/*.jpg
+
+# =============================================================================
+# Logs and Databases
+# =============================================================================
+*.log
+logs/
+*.sql
+*.sqlite
+*.db
+
+# =============================================================================
+# Cache and Temporary Files
+# =============================================================================
+.cache/
+*.cache
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.~*
+
+# =============================================================================
+# Testing and Coverage
+# =============================================================================
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.hypothesis/
+coverage.xml
+*.cover
+*.py,cover
+
+# =============================================================================
+# Web Application Specific
+# =============================================================================
+# Dash/Flask cache
+flask_session/
+instance/
+.dash_app_cache/
+
+# Static files (except assets)
+static/
+!assets/
+
+# =============================================================================
+# Documentation
+# =============================================================================
+docs/_build/
+docs/_static/
+docs/_templates/
+site/
+.readthedocs.yml
+
+# =============================================================================
+# Environment and Configuration
+# =============================================================================
+.env
+.env.local
+.env.*.local
+*.env
+
+# =============================================================================
+# Package Management
+# =============================================================================
+# Poetry
+poetry.lock
+
+# Pipenv
+Pipfile.lock
+
+# =============================================================================
+# Backup and Old Files
+# =============================================================================
+*.bak
+*.backup
+*_old.*
+*_backup.*
+*_OLD.*
+*_BACKUP.*
+app_old.py
+
+# =============================================================================
+# Project Specific
+# =============================================================================
+# Generated colormap (can be regenerated with scripts/generate_colormap.py)
+assets/colormap_2d.npy
+
+# Jupyter notebooks (uncomment if you want to track them)
+# notebooks/*.ipynb
+
+# Local configuration overrides
+config_local.py
+
+# =============================================================================
+# Git and Version Control
+# =============================================================================
+*.orig
+*.rej
+.gitattributes
+
+# =============================================================================
+# Misc
+# =============================================================================
+*.kate-swp
+.*.sw[op]
+*~
+Session.vim

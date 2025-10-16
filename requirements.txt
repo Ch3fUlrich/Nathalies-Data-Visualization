@@ -1,0 +1,20 @@
+# Core scientific computing
+numpy>=1.26.0
+scipy>=1.11.0
+pandas>=2.1.0
+
+# Visualization
+matplotlib>=3.8.0
+plotly>=5.18.0
+dash>=2.14.0
+
+# Machine learning
+scikit-learn>=1.7.0
+umap-learn>=0.5.6
+
+# Data I/O
+h5py>=3.10.0
+pyyaml>=6.0.1
+
+# Caching and utilities
+flask-caching>=2.1.0
